@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Perform Store — Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header-row">
+            <a class="logo" href="index.html">Perform<span class="accent">Store</span></a>
+            <nav class="nav" aria-label="Main navigation">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="products.html" class="nav-link">Products</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link active">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <a href="cart.html" class="cart-link">🛒 <span class="cart-badge" id="cartCountContact">0</span></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main container">
+        <h2 class="section-title">Contact Us</h2>
+        <form id="contactForm" class="contact-form">
+            <input id="contactName" type="text" placeholder="Your name" required>
+            <input id="contactEmail" type="email" placeholder="Your email" required>
+            <textarea id="contactMessage" rows="6" placeholder="Your message" required></textarea>
+            <div class="center-row"><button type="submit" class="btn btn-primary">Send Message</button></div>
+            <p id="contactStatus" class="message"></p>
+        </form>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div><strong>Perform Store</strong></div>
+            <div class="footer-links"><a href="index.html">Home</a> · <a href="products.html">Products</a></div>
+            <div class="social">
+                <a class="social-link" href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+                <a class="social-link" href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+                <a class="social-link" href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+    <script defer src="products.data.js"></script>
+    <script defer src="main.js"></script>
+</body>
+
+</html>

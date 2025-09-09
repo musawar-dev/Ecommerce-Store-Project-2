@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Perform Store — Home</title>
+    <meta name="description"
+        content="Perform Store — demo e-commerce frontend (Home, Products, Product detail, Cart)" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header-row">
+            <a class="logo" href="index.html">Perform<span class="accent">Store</span></a>
+
+            <nav class="nav" aria-label="Main navigation">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="products.html" class="nav-link">Products</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <form id="miniSearchForm" class="mini-search" onsubmit="event.preventDefault(); gotoSearch();">
+                    <input id="miniSearchInput" aria-label="Search products" placeholder="Search products..." />
+                    <button type="submit">Search</button>
+                </form>
+
+                <a href="cart.html" class="cart-link" title="Cart">
+                    🛒 <span class="cart-badge" id="cartCount">0</span>
+                </a>
+
+                <button id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+            </div>
+        </div>
+
+        <div id="mobileMenu" class="mobile-menu hidden" aria-hidden="true">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">Cart</a>
+        </div>
+    </header>
+
+    <main class="main container">
+        <section class="hero">
+            <div class="hero-inner">
+                <div>
+                    <h1>Perform Store</h1>
+                    <p class="lead">Quality products — fast, responsive, and optimized. Browse our collection and shop
+                        in PKR.</p>
+                    <div class="hero-ctas">
+                        <a class="btn btn-primary" href="products.html">Shop Products</a>
+                        <a class="btn btn-ghost" href="about.html">Learn More</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=900&q=60"
+                        alt="shop" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">Featured Products</h2>
+            <div id="homePreview" class="products-grid" aria-live="polite"></div>
+            <div class="center-row"><a class="btn btn-secondary" href="products.html">View All Products</a></div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <strong>Perform Store</strong>
+                <p class="muted">A demo e-commerce frontend. Currency: PKR.</p>
+            </div>
+
+            <div>
+                <strong>Quick Links</strong>
+                <nav class="footer-links">
+                    <a href="index.html">Home</a>
+                    <a href="products.html">Products</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="cart.html">Cart</a>
+                </nav>
+            </div>
+
+            <div>
+                <strong>Follow</strong>
+                <div class="social">
+                    <a href="https://www.linkedin.com" target="_blank" rel="noopener" class="social-link">LinkedIn</a>
+                    <a href="https://www.instagram.com" target="_blank" rel="noopener" class="social-link">Instagram</a>
+                    <a href="https://www.facebook.com" target="_blank" rel="noopener" class="social-link">Facebook</a>
+                </div>
+            </div>
+        </div>
+        <div class="container copy">© 2025 Perform Store — demo</div>
+    </footer>
+
+    <script defer src="products.data.js"></script>
+    <script defer src="main.js"></script>
+    <script defer src="catalog.js"></script>
+</body>
+
+</html>

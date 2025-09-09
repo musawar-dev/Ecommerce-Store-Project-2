@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Perform Store — Products</title>
+    <meta name="description" content="Products listing — Perform Store" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header-row">
+            <a class="logo" href="index.html">Perform<span class="accent">Store</span></a>
+
+            <nav class="nav" aria-label="Main navigation">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="products.html" class="nav-link active">Products</a>
+                <a href="about.html" class="nav-link">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="header-actions">
+                <form id="miniSearchForm2" class="mini-search" onsubmit="event.preventDefault(); doProductSearch();">
+                    <input id="miniSearchInput2" placeholder="Search products..." />
+                    <button type="button" onclick="doProductSearch()">Search</button>
+                </form>
+
+                <a href="cart.html" class="cart-link">🛒 <span class="cart-badge" id="cartCountProducts">0</span></a>
+                <button id="mobileMenuBtn2" class="mobile-menu-btn" aria-label="Toggle menu">☰</button>
+            </div>
+        </div>
+
+        <div id="mobileMenu2" class="mobile-menu hidden" aria-hidden="true">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html">Cart</a>
+        </div>
+    </header>
+
+    <main class="main container">
+        <section class="catalog-toolbar">
+            <div class="filters">
+                <select id="filterCategory">
+                    <option value="">All Categories</option>
+                </select>
+
+                <select id="sortSelect">
+                    <option value="default">Sort: Default</option>
+                    <option value="price-asc">Price: Low → High</option>
+                    <option value="price-desc">Price: High → Low</option>
+                    <option value="rating-desc">Rating</option>
+                </select>
+
+                <div class="price-range">
+                    <label>Price (PKR):</label>
+                    <input type="number" id="minPrice" placeholder="Min" />
+                    <input type="number" id="maxPrice" placeholder="Max" />
+                    <button class="btn" id="applyFilterBtn">Apply</button>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2 class="section-title">All Products</h2>
+            <div id="productsGrid" class="products-grid" aria-live="polite"></div>
+            <div class="center-row">
+                <button id="loadMoreProducts" class="btn btn-primary">Load More</button>
+            </div>
+            <p id="catalogMessage" class="message"></p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div><strong>Perform Store</strong></div>
+            <div class="footer-links"><a href="index.html">Home</a> · <a href="cart.html">Cart</a></div>
+            <div class="social">
+                <a class="social-link" href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+                <a class="social-link" href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+                <a class="social-link" href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+    <script defer src="products.data.js"></script>
+    <script defer src="main.js"></script>
+    <script defer src="catalog.js"></script>
+</body>
+
+</html>

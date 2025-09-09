@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Perform Store — About</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="container header-row">
+            <a class="logo" href="index.html">Perform<span class="accent">Store</span></a>
+            <nav class="nav" aria-label="Main navigation">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="products.html" class="nav-link">Products</a>
+                <a href="about.html" class="nav-link active">About</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+            </nav>
+            <div class="header-actions">
+                <a href="cart.html" class="cart-link">🛒 <span class="cart-badge" id="cartCountAbout">0</span></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="main container">
+        <h2 class="section-title">About Perform Store</h2>
+
+        <p>
+            Perform Store is a lightweight, frontend-only e-commerce demo built to showcase a clean,
+            responsive shopping experience with performance in mind. It is designed for speed,
+            accessibility, and ease of use — a great foundation for further development or as a
+            teaching reference for frontend workflows.
+        </p>
+
+        <h3 style="margin-top:14px">Our approach</h3>
+        <p>
+            We use a simple product dataset and modern progressive enhancement techniques:
+            images are lazy-loaded, scripts use `defer`, and all actions like cart updates are
+            performed client-side and persisted in the browser using `localStorage`. The UI focuses
+            on clarity: large imagery, readable typography, clear CTAs, and subtle motion for feedback.
+        </p>
+
+        <h3 style="margin-top:14px">What you can do here</h3>
+        <ul>
+            <li>Browse 20 curated sample products</li>
+            <li>Search and filter products</li>
+            <li>View product details and add items to a persistent cart</li>
+            <li>Simulate a checkout flow (demo)</li>
+        </ul>
+
+        <p style="margin-top:12px">
+            This demo uses free imagery from Unsplash and is intended for demonstration and learning.
+            You can customize products, currency, shipping logic, and visual style easily by editing
+            the `js/products.data.js` and `style.css` files.
+        </p>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div><strong>Perform Store</strong></div>
+            <div class="footer-links"><a href="index.html">Home</a> · <a href="products.html">Products</a></div>
+            <div class="social">
+                <a class="social-link" href="https://www.linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+                <a class="social-link" href="https://www.instagram.com" target="_blank" rel="noopener">Instagram</a>
+                <a class="social-link" href="https://www.facebook.com" target="_blank" rel="noopener">Facebook</a>
+            </div>
+        </div>
+    </footer>
+
+    <script defer src="products.data.js"></script>
+    <script defer src="main.js"></script>
+</body>
+
+</html>
